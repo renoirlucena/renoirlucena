@@ -1,25 +1,27 @@
-### Hi, I'm Renoir
+# Renoir Lucena
 
-I'm a software developer focused on cybersecurity and automation. I like building small tools that solve a real problem and learning how systems break under the hood.
+Cyber Operations student and software developer building a portfolio in defensive security and automation.
 
-Right now I'm finishing a B.S. in Cyber Operations and spending most of my free time on AI agents, security tooling, and Linux automation.
+I'm finishing a B.S. in Cyber Operations at the University of Maryland Global Campus and preparing for graduate study. My current learning focus is security operations, incident response, and threat hunting.
 
-### What I work with
+## Portfolio
 
-- **Languages:** Python, JavaScript / Node.js, Ruby, Bash
-- **Web:** Express, Rails, REST APIs
-- **Security & infra:** Linux, networking, common offensive and defensive tooling
-- **AI:** LLM APIs, agent frameworks, prompt and tool design
+Start with the [security portfolio](https://github.com/renoirlucena/renoirlucena/tree/main/portfolio). It separates documented work from planned projects and records the evidence and limitations behind each result.
 
-### A few things I've built
+| Material | Current status |
+| --- | --- |
+| [Code Analyzer source review](https://github.com/renoirlucena/code-analyzer/blob/master/docs/source-review.md) | Completed static inspection of a development prototype. Runtime testing and repairs remain outstanding. |
+| [Defensive security project plan](https://github.com/renoirlucena/renoirlucena/blob/main/portfolio/ROADMAP.md) | Planned investigations, detections, and log-analysis work. |
+| [Reporting method](https://github.com/renoirlucena/renoirlucena/blob/main/portfolio/METHOD.md) | Standards for evidence, reproducibility, attribution, and publication. |
 
-- **[code-analyzer](https://github.com/renoirlucena/code-analyzer)** — small web app that uploads a project and asks an LLM to review it. Express backend, vanilla JS frontend.
-- **[csv-transform](https://github.com/renoirlucena/csv-transform)** — Python script for cleaning and normalizing messy CSV exports. Handles phone numbers, names, dedup.
+## Development background
 
-### Currently building
+Python, JavaScript / Node.js, Ruby, Bash, Express, Rails, and REST APIs.
 
-AI agents that automate boring parts of my workflow, and a few security side projects I'll open source when they're ready.
+[Lidi Studio](https://github.com/renoirlucena/lidi-studio) is a separate web and infrastructure project. Its implementation and deployment status should be assessed from the repository's current files and documentation.
 
-### Reach me
+## Current direction
 
-Open to interesting work and collaborations. Best way to reach me is through GitHub.
+I'm building toward investigations that explain what happened, detections that can be tested, and small tools that make analysis repeatable. Graduate study and independent projects will support that work.
+
+Project-specific assistance and validation limits are recorded with the relevant material.
